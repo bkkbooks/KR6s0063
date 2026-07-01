@@ -1,0 +1,148 @@
+canonical_identifier: bkk:krp/KR6s0063/P/v1
+canonical_location: https://kanripo.org/bkk/KR6s0063/P/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大明太宗文皇帝御製序讚文
+  identifiers:
+    krp: KR6s0063
+    cbeta: P178n1610
+    cbeta_old_id: P178n1610
+    authorityid: CA0008307
+    json_key: P1610
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/P/P178/P178n1610.xml
+    old_id: P178n1610
+  edition:
+    short: P
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0063_000-P.yaml, hash: 'sha256:db3def1cf8a20d86564344a8647a66f7586740069ce1332fcfa90709665cc5c8'}
+  - {seq: 1, filename: KR6s0063_001-P.yaml, hash: 'sha256:52849a994c7baa8a17cce8d84e54c52aa542ab49e5882e6fae3b723221f93676'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0063_000-P.markers.yaml, hash: 'sha256:9e7b51354d2778568e9e4c6f2cb2a85a95af41c643d0ebf865bb64037248ad36'}
+  - {seq: 1, role: markers, filename: assets/KR6s0063_001-P.markers.yaml, hash: 'sha256:ae6fc6156decdbbefef0b40b1eb4492a0c24ae06eacc18a3ad80b8963e84aa13'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-juan-start
+    span:
+    - body
+    - 0
+    - 3379
+  label: 大明太宗文皇帝御製序讚文十篇主十
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 篇目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-2
+    span:
+    - body
+    - 64
+    - 64
+  label: 藏經讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-3
+    span:
+    - body
+    - 554
+    - 554
+  label: 如來正宗大覺妙經序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-4
+    span:
+    - body
+    - 1050
+    - 1050
+  label: 四部經序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-5
+    span:
+    - body
+    - 1368
+    - 1368
+  label: 聖妙吉祥真實名經序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-6
+    span:
+    - body
+    - 1963
+    - 1963
+  label: 喜金剛本續序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-7
+    span:
+    - body
+    - 2266
+    - 2266
+  label: 般若論中道論對論律論比量論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-8
+    span:
+    - body
+    - 2585
+    - 2585
+  label: 經牌讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-9
+    span:
+    - body
+    - 2671
+    - 2671
+  label: 釋迦如來金像讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-10
+    span:
+    - body
+    - 2820
+    - 2820
+  label: 尊勝佛母讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0063_P_001-mulu-11
+    span:
+    - body
+    - 3246
+    - 3246
+  label: 藏經跋尾
+  type: mulu
+  level: 1
+hash: sha256:98300a2671d136868a10030e3774604a6b2d8fab432b05738fa5caaf57ef15c6

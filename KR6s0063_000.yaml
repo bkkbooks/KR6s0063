@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0063/p/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大明太宗文皇帝御製序讚文
+  edition:
+    short: p
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/P/P178/P178n1610.xml
+    old_id: P178n1610
+hash: sha256:db3def1cf8a20d86564344a8647a66f7586740069ce1332fcfa90709665cc5c8
