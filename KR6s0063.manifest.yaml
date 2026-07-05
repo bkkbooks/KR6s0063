@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0063_000.yaml, hash: 'sha256:db3def1cf8a20d86564344a8647a66f7586740069ce1332fcfa90709665cc5c8'}
-  - {seq: 1, filename: KR6s0063_001.yaml, hash: 'sha256:d40b8d90df5306bd5a465c43c6a3fec3a922858543be0dfdda5d0df59959bc70'}
+  - {seq: 1, filename: KR6s0063_001.yaml, hash: 'sha256:52849a994c7baa8a17cce8d84e54c52aa542ab49e5882e6fae3b723221f93676'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6s0063_001.markers.yaml, hash: 'sha256:9d5bbfe3e9c43caf706cbfbf2ef4c21909a6dc3fc2704a6fc5c8a2aec20c91dd'}
+  - {seq: 0, role: markers, filename: assets/KR6s0063_000.markers.yaml, hash: 'sha256:7459d4d64ad5ecfab768c248805b97d039719e8603d36de966cff39c3ce351e6'}
+  - {seq: 1, role: markers, filename: assets/KR6s0063_001.markers.yaml, hash: 'sha256:7c744b36202e27dd35619124c48c20c3ae3a59c1e541914788855ff035762dd2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -141,9 +142,6 @@ table_of_contents:
   label: 藏經跋尾
   type: mulu
   level: 1
-hash: sha256:02a1a6d18d26d627c29d85ad55948e51f47411f80d84ec747b5f3f127332f37c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a038f5d4b72127b2d1d8449c30fbfc1f723297295fc33bb2223557a9b169298e
 editions:
 - short: P
