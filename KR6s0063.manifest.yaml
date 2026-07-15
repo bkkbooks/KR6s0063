@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0063/v1
 canonical_location: https://kanripo.org/bkk/KR6s0063/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大明太宗文皇帝御製序讚文
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6s0063_000.yaml, hash: 'sha256:db3def1cf8a20d86564344a8647a66f7586740069ce1332fcfa90709665cc5c8'}
-  - {seq: 1, filename: KR6s0063_001.yaml, hash: 'sha256:52849a994c7baa8a17cce8d84e54c52aa542ab49e5882e6fae3b723221f93676'}
+  - {seq: 1, filename: KR6s0063_001.yaml, hash: 'sha256:c4b01fec710d2153c30cd06c789d8d03c2be122f475c59faeb7c502a4e0e7df9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0063_000.markers.yaml, hash: 'sha256:7459d4d64ad5ecfab768c248805b97d039719e8603d36de966cff39c3ce351e6'}
-  - {seq: 1, role: markers, filename: assets/KR6s0063_001.markers.yaml, hash: 'sha256:7c744b36202e27dd35619124c48c20c3ae3a59c1e541914788855ff035762dd2'}
+  - {seq: 1, role: markers, filename: assets/KR6s0063_001.markers.yaml, hash: 'sha256:e9bdd2a311ae527a1bb9134d9688d5cd97984c8443cea966e5dba79b0a70f1b0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -142,6 +142,9 @@ table_of_contents:
   label: 藏經跋尾
   type: mulu
   level: 1
-hash: sha256:a038f5d4b72127b2d1d8449c30fbfc1f723297295fc33bb2223557a9b169298e
+hash: sha256:8d5b304373fbf84d90cfb3d6ef5c74ca97e80a76f558cc8c18e68148e76f91f0
 editions:
 - short: P
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
